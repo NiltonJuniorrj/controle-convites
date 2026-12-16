@@ -19,12 +19,6 @@
       --ok-bg: #dcfce7;
       --ok-text: #166534;
       --ok-border: #86efac;
-      --warn-bg: #fef3c7;
-      --warn-text: #92400e;
-      --warn-border: #fde68a;
-      --danger-bg: #fee2e2;
-      --danger-text: #991b1b;
-      --danger-border: #fca5a5;
     }
 
     * {
@@ -47,13 +41,13 @@
     }
 
     .topbar-inner {
-      max-width: 1080px;
+      max-width: 980px;
       margin: 0 auto;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 12px;
     }
 
     .topbar h1 {
@@ -69,155 +63,24 @@
       color: #cbd5e1;
     }
 
-    .topbar-acoes {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .btn {
-      border: 1px solid transparent;
-      border-radius: 9px;
-      padding: 8px 14px;
-      font-size: 0.84rem;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      text-decoration: none;
-      transition: background-color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
-    }
-
-    .btn:disabled {
-      opacity: 0.5;
-      cursor: not-allowed;
-    }
-
-    .btn-primario {
-      background: var(--primary);
-      color: #ffffff;
-    }
-
-    .btn-primario:hover:not(:disabled) {
-      background: var(--primary-hover);
-    }
-
-    .btn-secundario {
-      background: #ffffff;
-      color: var(--text);
-      border-color: var(--border);
-    }
-
-    .btn-secundario:hover:not(:disabled) {
-      background: #f8fafc;
-      border-color: #94a3b8;
-    }
-
-    .btn-claro-topo {
+    .resumo-topo-badge {
       background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
       color: #ffffff;
-      border-color: rgba(255, 255, 255, 0.28);
-    }
-
-    .btn-claro-topo:hover:not(:disabled) {
-      background: rgba(255, 255, 255, 0.24);
-    }
-
-    .btn-mini {
-      padding: 4px 9px;
-      font-size: 0.75rem;
-      border-radius: 7px;
-      background: #f8fafc;
-      color: #1e293b;
-      border: 1px solid var(--border);
-    }
-
-    .btn-mini:hover:not(:disabled) {
-      background: #e2e8f0;
-    }
-
-    .btn-perigo {
-      background: #fef2f2;
-      color: #b91c1c;
-      border-color: #fecaca;
-    }
-
-    .btn-perigo:hover:not(:disabled) {
-      background: #fee2e2;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      white-space: nowrap;
     }
 
     .container {
-      max-width: 1080px;
-      margin: 20px auto 40px;
+      max-width: 980px;
+      margin: 22px auto 40px;
       padding: 0 16px;
       display: flex;
       flex-direction: column;
       gap: 16px;
-    }
-
-    .resumo-card {
-      background: var(--surface);
-      border: 1px solid var(--border-soft);
-      border-radius: 14px;
-      padding: 16px 18px;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .resumo-topo {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .resumo-metricas {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px 18px;
-      align-items: center;
-    }
-
-    .metrica-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 5px 11px;
-      border-radius: 999px;
-      font-size: 0.8rem;
-      font-weight: 700;
-      background: #f8fafc;
-      border: 1px solid var(--border-soft);
-      color: #1e293b;
-    }
-
-    .barra-progresso-wrap {
-      width: 100%;
-      height: 10px;
-      background: #e2e8f0;
-      border-radius: 999px;
-      overflow: hidden;
-    }
-
-    .barra-progresso-fill {
-      height: 100%;
-      width: 0%;
-      background: #2563eb;
-      transition: width 0.2s ease, background-color 0.2s ease;
-    }
-
-    .nota-info {
-      font-size: 0.78rem;
-      color: var(--muted);
-      background: #f8fafc;
-      border-left: 3px solid #3b82f6;
-      padding: 8px 11px;
-      border-radius: 0 8px 8px 0;
     }
 
     .grid-contas {
@@ -230,34 +93,29 @@
       background: var(--surface);
       border: 1px solid var(--border-soft);
       border-radius: 14px;
-      padding: 16px;
-      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+      padding: 18px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
       display: flex;
       flex-direction: column;
       gap: 12px;
-    }
-
-    .card-conta.limite-atingido {
-      border-color: var(--danger-border);
-      background: #fffafa;
     }
 
     .card-conta-topo {
       display: flex;
       align-items: flex-start;
       justify-content: space-between;
-      gap: 8px;
+      gap: 10px;
     }
 
     .conta-titulo {
       margin: 0;
-      font-size: 1rem;
+      font-size: 1.02rem;
       font-weight: 800;
       color: var(--text);
     }
 
     .conta-email {
-      font-size: 0.82rem;
+      font-size: 0.84rem;
       font-weight: 600;
       color: var(--accent);
       word-break: break-all;
@@ -265,20 +123,20 @@
     }
 
     .conta-obs {
-      font-size: 0.76rem;
+      font-size: 0.78rem;
       color: var(--subtle);
       background: #f8fafc;
       border: 1px dashed var(--border);
       border-radius: 8px;
-      padding: 6px 9px;
+      padding: 6px 10px;
     }
 
     .badge {
       display: inline-flex;
       align-items: center;
-      padding: 3px 9px;
+      padding: 3px 10px;
       border-radius: 999px;
-      font-size: 0.71rem;
+      font-size: 0.72rem;
       font-weight: 800;
       border: 1px solid transparent;
       white-space: nowrap;
@@ -291,135 +149,70 @@
       border-color: var(--ok-border);
     }
 
-    .badge-warn {
-      background: var(--warn-bg);
-      color: var(--warn-text);
-      border-color: var(--warn-border);
-    }
-
-    .badge-danger {
-      background: var(--danger-bg);
-      color: var(--danger-text);
-      border-color: var(--danger-border);
-    }
-
     .badge-neutro {
       background: #f1f5f9;
       color: #475569;
       border-color: var(--border);
     }
 
-    .cota-box {
-      background: #f8fafc;
-      border: 1px solid var(--border-soft);
-      border-radius: 10px;
-      padding: 10px 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .cota-linha-topo {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      font-size: 0.8rem;
-      font-weight: 700;
-    }
-
-    .cota-controles {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 5px;
-    }
-
-    .cota-input {
-      width: 64px;
-      padding: 4px 6px;
-      border: 1px solid var(--border);
-      border-radius: 7px;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-align: center;
-      color: var(--text);
-      background: #ffffff;
-    }
-
     .url-preview {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.72rem;
+      font-size: 0.73rem;
       color: var(--muted);
       background: #f8fafc;
       border: 1px solid var(--border-soft);
       border-radius: 8px;
-      padding: 6px 9px;
+      padding: 8px 10px;
       word-break: break-all;
     }
 
     .card-acoes {
-      display: grid;
-      grid-template-columns: 1fr auto auto;
-      gap: 7px;
+      display: flex;
+      gap: 8px;
       margin-top: auto;
     }
 
-    .editor-box {
-      background: #f8fafc;
-      border: 1px solid #cbd5e1;
-      border-radius: 10px;
-      padding: 10px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .campo-label {
-      display: block;
-      font-size: 0.72rem;
-      font-weight: 700;
-      color: var(--muted);
-      margin-bottom: 3px;
-    }
-
-    .campo-input {
-      width: 100%;
-      padding: 7px 9px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      font-size: 0.82rem;
-      font-family: inherit;
-      color: var(--text);
-      background: #ffffff;
-    }
-
-    .painel-avancado {
-      background: var(--surface);
-      border: 1px solid var(--border-soft);
-      border-radius: 14px;
-      padding: 14px 18px;
-    }
-
-    .painel-avancado summary {
-      cursor: pointer;
-      font-weight: 800;
-      font-size: 0.9rem;
-      color: var(--text);
-    }
-
-    .codigo-export {
-      width: 100%;
-      min-height: 150px;
-      margin-top: 10px;
-      padding: 10px;
-      border: 1px solid var(--border);
+    .btn {
+      border: 1px solid transparent;
       border-radius: 9px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.76rem;
-      background: #0f172a;
-      color: #e2e8f0;
-      resize: vertical;
+      padding: 9px 14px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+      transition: background-color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:disabled,
+    .btn.desabilitado {
+      opacity: 0.5;
+      cursor: not-allowed;
+      pointer-events: none;
+    }
+
+    .btn-primario {
+      background: var(--primary);
+      color: #ffffff;
+      flex: 1;
+    }
+
+    .btn-primario:hover:not(:disabled):not(.desabilitado) {
+      background: var(--primary-hover);
+    }
+
+    .btn-secundario {
+      background: #ffffff;
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-secundario:hover:not(:disabled) {
+      background: #f8fafc;
+      border-color: #94a3b8;
     }
 
     .toast-status {
@@ -444,15 +237,6 @@
       opacity: 1;
       transform: translateY(0);
     }
-
-    @media (max-width: 520px) {
-      .card-acoes {
-        grid-template-columns: 1fr 1fr;
-      }
-      .card-acoes .btn-abrir-convite {
-        grid-column: 1 / -1;
-      }
-    }
   </style>
 </head>
 <body>
@@ -460,184 +244,54 @@
     <div class="topbar-inner">
       <div>
         <h1>✉️ Central de Links — Envio de Convites</h1>
-        <p>Gerencie os links de implantação de cada conta Google e acompanhe a cota diária usada.</p>
+        <p>Acesso direto à tela de convites por conta Google implantada.</p>
       </div>
-      <div class="topbar-acoes">
-        <button type="button" id="btnAdicionarConta" class="btn btn-claro-topo" onclick="alternarFormNovaConta()">
-          ➕ Adicionar conta
-        </button>
-        <button type="button" id="btnZerarContadores" class="btn btn-claro-topo" onclick="zerarTodosContadores()">
-          🔄 Zerar contagem de hoje
-        </button>
-      </div>
+      <div id="resumoContasConfiguradas" class="resumo-topo-badge">0 de 4 links ativos</div>
     </div>
   </header>
 
   <main class="container">
-    <section class="resumo-card">
-      <div class="resumo-topo">
-        <div class="resumo-metricas">
-          <span class="metrica-pill" id="resumoDataHoje">📅 Hoje</span>
-          <span class="metrica-pill" id="resumoContasConfiguradas">🔗 0 de 4 contas com link</span>
-          <span class="metrica-pill" id="resumoCotaGlobal">📊 Enviados hoje: 0 / 400</span>
-          <span class="metrica-pill" id="resumoRestanteGlobal">✉️ Disponível est.: 400</span>
-        </div>
-      </div>
-      <div class="barra-progresso-wrap" aria-hidden="true">
-        <div id="barraGlobalFill" class="barra-progresso-fill"></div>
-      </div>
-      <div class="nota-info">
-        💡 O contador <strong>0 / 100</strong> de cada cartão é salvo localmente neste navegador apenas para ajudar a controlar quantos envios você já fez hoje (reinicia automaticamente no dia seguinte). A cota real oficial do Google aparece no topo do modal de e-mail dentro de cada link.
-      </div>
-    </section>
-
-    <section id="formNovaContaWrap" class="resumo-card" style="display: none;">
-      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
-        <strong>➕ Adicionar nova conta de envio</strong>
-        <button type="button" class="btn btn-mini" onclick="alternarFormNovaConta(false)">✕ Fechar</button>
-      </div>
-      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:10px;">
-        <div>
-          <label class="campo-label" for="novaContaNome">Nome de identificação</label>
-          <input type="text" id="novaContaNome" class="campo-input" placeholder="Ex.: Conta 04" />
-        </div>
-        <div>
-          <label class="campo-label" for="novaContaEmail">E-mail da conta</label>
-          <input type="email" id="novaContaEmail" class="campo-input" placeholder="Ex.: cema.cerimonial04@gmail.com" />
-        </div>
-        <div>
-          <label class="campo-label" for="novaContaLimite">Limite diário</label>
-          <input type="number" id="novaContaLimite" class="campo-input" min="1" max="5000" value="100" />
-        </div>
-      </div>
-      <div>
-        <label class="campo-label" for="novaContaUrl">URL do Web App (/exec)</label>
-        <input type="url" id="novaContaUrl" class="campo-input" placeholder="https://script.google.com/macros/s/.../exec" />
-      </div>
-      <div>
-        <label class="campo-label" for="novaContaObs">Observação / Setor atribuído (opcional)</label>
-        <input type="text" id="novaContaObs" class="campo-input" placeholder="Ex.: Setor Azul / Grupo X" />
-      </div>
-      <div style="display:flex; justify-content:flex-end; gap:8px;">
-        <button type="button" class="btn btn-secundario" onclick="alternarFormNovaConta(false)">Cancelar</button>
-        <button type="button" class="btn btn-primario" onclick="salvarNovaConta()">💾 Salvar conta</button>
-      </div>
-    </section>
-
     <section id="gridContas" class="grid-contas" aria-label="Links das contas de envio"></section>
-
-    <details class="painel-avancado" id="painelExportCodigo">
-      <summary>⚙️ Fixar links no código index.html do GitHub (para funcionar em qualquer computador)</summary>
-      <p style="font-size: 0.82rem; color: #475569; margin: 8px 0;">
-        Você pode editar os links diretamente na matriz <code>CONTAS_CONFIG</code> deste arquivo <code>index.html</code> no GitHub, ou configurar pelos botões <strong>✏️ Link</strong> acima e copiar o bloco gerado abaixo para substituir o <code>CONTAS_CONFIG</code> no arquivo do repositório:
-      </p>
-      <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:6px;">
-        <button type="button" class="btn btn-primario" onclick="atualizarBlocoExportacao(true)">📋 Copiar CONTAS_CONFIG atualizado</button>
-        <button type="button" class="btn btn-secundario" onclick="restaurarPadroesArquivo()">↺ Limpar edições locais de links</button>
-      </div>
-      <textarea id="textareaExportConfig" class="codigo-export" readonly aria-label="Código CONTAS_CONFIG gerado"></textarea>
-    </details>
   </main>
 
   <div id="toastStatus" class="toast-status" role="status" aria-live="polite"></div>
 
   <script>
     // =========================================================================
-    // CONFIGURAÇÃO FIXA DO ARQUIVO index.html
-    // Cole abaixo a URL /exec da implantação de cada conta do Apps Script.
-    // O sistema adiciona "?pagina=convites" automaticamente ao abrir ou copiar.
+    // LINKS ESTÁTICOS POR CONTA (edite apenas urlExec quando necessário)
     // =========================================================================
     var CONTAS_CONFIG = [
       {
         id: 'principal',
         nome: 'Conta Principal',
         email: 'cema.cerimonial@gmail.com',
-        urlExec: '', // Ex.: 'https://script.google.com/macros/s/AKfycb.../exec'
-        limiteDiario: 100,
+        urlExec: 'https://script.google.com/macros/s/AKfycbyLeHIdfPZZLsiPO2DkZWVQlirzI0jesd7F82XpE5iZ8-p2q_Aw4sNwhKI9dKiURVi-/exec?pagina=convites',
         observacao: 'Conta principal / administração'
       },
       {
         id: 'conta01',
         nome: 'Conta 01',
         email: 'cema.cerimonial01@gmail.com',
-        urlExec: '',
-        limiteDiario: 100,
-        observacao: 'Envios auxiliares — bloco 01'
+        urlExec: 'https://script.google.com/macros/s/AKfycbx2WUXCl8Ug91WhiwcThcx_vSQwm3XQ_Jyg3RU684scMsN-eydjt6WrMnTvp2X6-GOh/exec?pagina=convites',
+        observacao: 'Envios auxiliares — 01'
       },
       {
         id: 'conta02',
         nome: 'Conta 02',
         email: 'cema.cerimonial02@gmail.com',
-        urlExec: '',
-        limiteDiario: 100,
-        observacao: 'Envios auxiliares — bloco 02'
+        urlExec: 'https://script.google.com/macros/s/AKfycbyde5zYIQZFWtkRgclcVAOs89bZrUvi7B9X1xigwqymvBO8MlS6IqyO5AV_URk0o7c/exec?pagina=convites',
+        observacao: 'Envios auxiliares — 02'
       },
       {
         id: 'conta03',
         nome: 'Conta 03',
         email: 'cema.cerimonial03@gmail.com',
-        urlExec: '',
-        limiteDiario: 100,
-        observacao: 'Envios auxiliares — bloco 03'
+        urlExec: 'https://script.google.com/macros/s/AKfycbzlTvlAeh8_7yNf0ovTSPQSoM_fnKlT3IA2xaJganxAM0CfBnnZS1muLLzSQvdGnDof/exec?pagina=convites',
+        observacao: 'Envios auxiliares — 03'
       }
     ];
 
-    var CHAVE_STORAGE_ESTADO = 'PORTAL_CONVITES_ESTADO_V1';
     var toastTimer = null;
-    var estadoApp = null;
-    var contasEmEdicao = {};
-
-    function obterDataHojeLocal() {
-      var d = new Date();
-      var ano = d.getFullYear();
-      var mes = String(d.getMonth() + 1).padStart(2, '0');
-      var dia = String(d.getDate()).padStart(2, '0');
-      return ano + '-' + mes + '-' + dia;
-    }
-
-    function formatarDataBr(iso) {
-      var partes = String(iso || '').split('-');
-      if (partes.length !== 3) return iso || '';
-      return partes[2] + '/' + partes[1] + '/' + partes[0];
-    }
-
-    function lerStorageSeguro() {
-      try {
-        var bruto = localStorage.getItem(CHAVE_STORAGE_ESTADO);
-        return bruto ? JSON.parse(bruto) : null;
-      } catch (e) {
-        return null;
-      }
-    }
-
-    function salvarStorageSeguro(dados) {
-      try {
-        localStorage.setItem(CHAVE_STORAGE_ESTADO, JSON.stringify(dados));
-      } catch (e) {
-        // Ignora caso localStorage esteja bloqueado
-      }
-    }
-
-    function carregarEstadoInicial() {
-      var hoje = obterDataHojeLocal();
-      var salvo = lerStorageSeguro();
-      if (!salvo || typeof salvo !== 'object') {
-        salvo = { data: hoje, contadores: {}, overrides: {}, extras: [], ocultas: {} };
-      }
-      if (!salvo.contadores || typeof salvo.contadores !== 'object') salvo.contadores = {};
-      if (!salvo.overrides || typeof salvo.overrides !== 'object') salvo.overrides = {};
-      if (!Array.isArray(salvo.extras)) salvo.extras = [];
-      if (!salvo.ocultas || typeof salvo.ocultas !== 'object') salvo.ocultas = {};
-
-      // Zera contagem diária automaticamente quando muda o dia
-      if (salvo.data !== hoje) {
-        salvo.data = hoje;
-        salvo.contadores = {};
-        salvarStorageSeguro(salvo);
-      }
-
-      estadoApp = salvo;
-    }
 
     function montarUrlConvites(urlBruta) {
       var texto = String(urlBruta || '').trim();
@@ -654,82 +308,6 @@
       }
     }
 
-    function normalizarNumeroLimite(val) {
-      var n = parseInt(val, 10);
-      if (isNaN(n) || n < 1) return 100;
-      return Math.min(5000, n);
-    }
-
-    function obterListaContasResolvida() {
-      var lista = [];
-
-      CONTAS_CONFIG.forEach(function (base) {
-        if (estadoApp.ocultas && estadoApp.ocultas[base.id]) return;
-        var ov = (estadoApp.overrides && estadoApp.overrides[base.id]) || {};
-        var urlArquivo = String(base.urlExec || '').trim();
-        var urlFinal = (ov.urlExec !== undefined && ov.urlExec !== null && String(ov.urlExec).trim() !== '')
-          ? String(ov.urlExec).trim()
-          : urlArquivo;
-        lista.push({
-          id: base.id,
-          origemArquivo: true,
-          nome: ov.nome !== undefined ? ov.nome : base.nome,
-          email: ov.email !== undefined ? ov.email : base.email,
-          urlExec: urlFinal,
-          urlDoArquivo: urlArquivo,
-          temOverrideUrl: Boolean(ov.urlExec && ov.urlExec !== urlArquivo),
-          limiteDiario: normalizarNumeroLimite(ov.limiteDiario !== undefined ? ov.limiteDiario : base.limiteDiario),
-          observacao: ov.observacao !== undefined ? ov.observacao : (base.observacao || '')
-        });
-      });
-
-      estadoApp.extras.forEach(function (ex) {
-        if (!ex || !ex.id) return;
-        lista.push({
-          id: ex.id,
-          origemArquivo: false,
-          nome: ex.nome || 'Conta extra',
-          email: ex.email || '',
-          urlExec: String(ex.urlExec || '').trim(),
-          urlDoArquivo: '',
-          temOverrideUrl: false,
-          limiteDiario: normalizarNumeroLimite(ex.limiteDiario),
-          observacao: ex.observacao || ''
-        });
-      });
-
-      return lista;
-    }
-
-    function obterUsadoHoje(contaId) {
-      var val = estadoApp.contadores[contaId];
-      var num = parseInt(val, 10);
-      return isNaN(num) || num < 0 ? 0 : num;
-    }
-
-    function definirUsadoHoje(contaId, novoValor, limite) {
-      var n = parseInt(novoValor, 10);
-      if (isNaN(n) || n < 0) n = 0;
-      var teto = Math.max(normalizarNumeroLimite(limite), 5000);
-      estadoApp.contadores[contaId] = Math.min(n, teto);
-      estadoApp.data = obterDataHojeLocal();
-      salvarStorageSeguro(estadoApp);
-      renderizarTudo();
-    }
-
-    function ajustarUsadoHoje(contaId, delta, limite) {
-      var atual = obterUsadoHoje(contaId);
-      definirUsadoHoje(contaId, atual + delta, limite);
-    }
-
-    function zerarTodosContadores() {
-      estadoApp.data = obterDataHojeLocal();
-      estadoApp.contadores = {};
-      salvarStorageSeguro(estadoApp);
-      renderizarTudo();
-      mostrarToast('Contagem diária zerada para hoje.');
-    }
-
     function mostrarToast(msg) {
       var el = document.getElementById('toastStatus');
       if (!el) return;
@@ -738,20 +316,7 @@
       if (toastTimer) clearTimeout(toastTimer);
       toastTimer = setTimeout(function () {
         el.classList.remove('visivel');
-      }, 2400);
-    }
-
-    function copiarTextoParaAreaTransferencia(texto, msgSucesso) {
-      if (!texto) return;
-      if (typeof navigator !== 'undefined' && navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
-        navigator.clipboard.writeText(texto).then(function () {
-          mostrarToast(msgSucesso || 'Copiado!');
-        }).catch(function () {
-          copiarFallbackLegacy(texto, msgSucesso);
-        });
-        return;
-      }
-      copiarFallbackLegacy(texto, msgSucesso);
+      }, 2200);
     }
 
     function copiarFallbackLegacy(texto, msgSucesso) {
@@ -770,172 +335,25 @@
       }
     }
 
-    function abrirLinkConviteConta(urlCompleta, conta) {
-      if (!urlCompleta) {
-        contasEmEdicao[conta.id] = true;
-        renderizarTudo();
-        mostrarToast('Cole a URL /exec de ' + conta.nome + ' antes de abrir.');
+    function copiarTextoParaAreaTransferencia(texto, msgSucesso) {
+      if (!texto) return;
+      if (typeof navigator !== 'undefined' && navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        navigator.clipboard.writeText(texto).then(function () {
+          mostrarToast(msgSucesso || 'Copiado!');
+        }).catch(function () {
+          copiarFallbackLegacy(texto, msgSucesso);
+        });
         return;
       }
-      if (typeof window.open === 'function') {
-        window.open(urlCompleta, '_blank', 'noopener,noreferrer');
-      }
-    }
-
-    function salvarEdicaoConta(conta, campos) {
-      var nomeLimpo = String(campos.nome || '').trim() || conta.nome;
-      var emailLimpo = String(campos.email || '').trim();
-      var urlBruta = String(campos.urlExec || '').trim();
-      var limiteLimpo = normalizarNumeroLimite(campos.limiteDiario);
-      var obsLimpa = String(campos.observacao || '').trim();
-
-      if (urlBruta && !montarUrlConvites(urlBruta)) {
-        mostrarToast('URL inválida. Informe um link começando com https://');
-        return;
-      }
-
-      if (conta.origemArquivo) {
-        estadoApp.overrides[conta.id] = {
-          nome: nomeLimpo,
-          email: emailLimpo,
-          urlExec: urlBruta,
-          limiteDiario: limiteLimpo,
-          observacao: obsLimpa
-        };
-      } else {
-        var idx = estadoApp.extras.findIndex(function (ex) { return ex.id === conta.id; });
-        if (idx !== -1) {
-          estadoApp.extras[idx].nome = nomeLimpo;
-          estadoApp.extras[idx].email = emailLimpo;
-          estadoApp.extras[idx].urlExec = urlBruta;
-          estadoApp.extras[idx].limiteDiario = limiteLimpo;
-          estadoApp.extras[idx].observacao = obsLimpa;
-        }
-      }
-
-      delete contasEmEdicao[conta.id];
-      salvarStorageSeguro(estadoApp);
-      renderizarTudo();
-      mostrarToast('Dados de ' + nomeLimpo + ' salvos!');
-    }
-
-    function removerConta(conta) {
-      if (conta.origemArquivo) {
-        estadoApp.ocultas[conta.id] = true;
-      } else {
-        estadoApp.extras = estadoApp.extras.filter(function (ex) { return ex.id !== conta.id; });
-      }
-      delete contasEmEdicao[conta.id];
-      salvarStorageSeguro(estadoApp);
-      renderizarTudo();
-      mostrarToast(conta.nome + ' removida desta visualização.');
-    }
-
-    function alternarFormNovaConta(forcar) {
-      var wrap = document.getElementById('formNovaContaWrap');
-      if (!wrap) return;
-      var abrir = forcar !== undefined ? Boolean(forcar) : wrap.style.display === 'none';
-      wrap.style.display = abrir ? 'flex' : 'none';
-    }
-
-    function salvarNovaConta() {
-      var nome = (document.getElementById('novaContaNome').value || '').trim();
-      var email = (document.getElementById('novaContaEmail').value || '').trim();
-      var url = (document.getElementById('novaContaUrl').value || '').trim();
-      var limite = normalizarNumeroLimite(document.getElementById('novaContaLimite').value);
-      var obs = (document.getElementById('novaContaObs').value || '').trim();
-
-      if (!nome && !email) {
-        mostrarToast('Informe pelo menos o nome ou e-mail da conta.');
-        return;
-      }
-      if (url && !montarUrlConvites(url)) {
-        mostrarToast('URL inválida. Informe um link começando com https://');
-        return;
-      }
-
-      estadoApp.extras.push({
-        id: 'extra_' + Date.now(),
-        nome: nome || email,
-        email: email,
-        urlExec: url,
-        limiteDiario: limite,
-        observacao: obs
-      });
-      salvarStorageSeguro(estadoApp);
-
-      document.getElementById('novaContaNome').value = '';
-      document.getElementById('novaContaEmail').value = '';
-      document.getElementById('novaContaUrl').value = '';
-      document.getElementById('novaContaLimite').value = '100';
-      document.getElementById('novaContaObs').value = '';
-      alternarFormNovaConta(false);
-      renderizarTudo();
-      mostrarToast('Conta adicionada!');
-    }
-
-    function restaurarPadroesArquivo() {
-      estadoApp.overrides = {};
-      estadoApp.ocultas = {};
-      contasEmEdicao = {};
-      salvarStorageSeguro(estadoApp);
-      renderizarTudo();
-      mostrarToast('Edições locais limpas; usando links do arquivo index.html.');
-    }
-
-    function atualizarBlocoExportacao(copiar) {
-      var contas = obterListaContasResolvida().map(function (c) {
-        return {
-          id: c.id,
-          nome: c.nome,
-          email: c.email,
-          urlExec: c.urlExec,
-          limiteDiario: c.limiteDiario,
-          observacao: c.observacao
-        };
-      });
-      var texto = 'var CONTAS_CONFIG = ' + JSON.stringify(contas, null, 2) + ';';
-      var ta = document.getElementById('textareaExportConfig');
-      if (ta) ta.value = texto;
-      if (copiar) {
-        copiarTextoParaAreaTransferencia(texto, 'Bloco CONTAS_CONFIG copiado!');
-      }
-      return texto;
-    }
-
-    function criarBadgeStatusConta(temLink, usado, limite) {
-      var badge = document.createElement('span');
-      if (!temLink) {
-        badge.className = 'badge badge-neutro';
-        badge.textContent = 'Sem link';
-        return badge;
-      }
-      if (usado >= limite) {
-        badge.className = 'badge badge-danger';
-        badge.textContent = 'Limite do dia';
-        return badge;
-      }
-      if (usado >= Math.floor(limite * 0.8)) {
-        badge.className = 'badge badge-warn';
-        badge.textContent = 'Quase no limite';
-        return badge;
-      }
-      badge.className = 'badge badge-ok';
-      badge.textContent = 'Disponível';
-      return badge;
+      copiarFallbackLegacy(texto, msgSucesso);
     }
 
     function renderizarCardConta(conta) {
       var urlConvite = montarUrlConvites(conta.urlExec);
       var temLink = Boolean(urlConvite);
-      var usado = obterUsadoHoje(conta.id);
-      var limite = conta.limiteDiario;
-      var pct = Math.min(100, Math.round((usado / limite) * 100));
-      var restante = Math.max(0, limite - usado);
-      var editando = Boolean(contasEmEdicao[conta.id]);
 
       var card = document.createElement('article');
-      card.className = 'card-conta' + (temLink && usado >= limite ? ' limite-atingido' : '');
+      card.className = 'card-conta';
 
       var topo = document.createElement('div');
       topo.className = 'card-conta-topo';
@@ -954,167 +372,39 @@
         titWrap.appendChild(emailDiv);
       }
 
+      var badge = document.createElement('span');
+      badge.className = 'badge ' + (temLink ? 'badge-ok' : 'badge-neutro');
+      badge.textContent = temLink ? 'Ativo' : 'Link pendente';
+
       topo.appendChild(titWrap);
-      topo.appendChild(criarBadgeStatusConta(temLink, usado, limite));
+      topo.appendChild(badge);
       card.appendChild(topo);
 
       if (conta.observacao) {
         var obsEl = document.createElement('div');
         obsEl.className = 'conta-obs';
-        obsEl.textContent = '📝 ' + conta.observacao;
+        obsEl.textContent = conta.observacao;
         card.appendChild(obsEl);
       }
 
-      var cotaBox = document.createElement('div');
-      cotaBox.className = 'cota-box';
-
-      var cotaTopo = document.createElement('div');
-      cotaTopo.className = 'cota-linha-topo';
-      var cotaLbl = document.createElement('span');
-      cotaLbl.textContent = 'Enviados hoje: ' + usado + ' / ' + limite;
-      var cotaRest = document.createElement('span');
-      cotaRest.style.color = restante === 0 ? '#b91c1c' : '#15803d';
-      cotaRest.textContent = 'Restam ' + restante;
-      cotaTopo.appendChild(cotaLbl);
-      cotaTopo.appendChild(cotaRest);
-
-      var barWrap = document.createElement('div');
-      barWrap.className = 'barra-progresso-wrap';
-      var barFill = document.createElement('div');
-      barFill.className = 'barra-progresso-fill';
-      barFill.style.width = pct + '%';
-      barFill.style.backgroundColor = usado >= limite ? '#dc2626' : (usado >= Math.floor(limite * 0.8) ? '#d97706' : '#2563eb');
-      barWrap.appendChild(barFill);
-
-      var ctrls = document.createElement('div');
-      ctrls.className = 'cota-controles';
-
-      [
-        ['-1', -1],
-        ['+1', 1],
-        ['+10', 10],
-        ['+25', 25]
-      ].forEach(function (par) {
-        var btnD = document.createElement('button');
-        btnD.type = 'button';
-        btnD.className = 'btn btn-mini';
-        btnD.textContent = par[0];
-        btnD.onclick = function () { ajustarUsadoHoje(conta.id, par[1], limite); };
-        ctrls.appendChild(btnD);
-      });
-
-      var inpQtd = document.createElement('input');
-      inpQtd.type = 'number';
-      inpQtd.className = 'cota-input';
-      inpQtd.min = '0';
-      inpQtd.value = String(usado);
-      inpQtd.title = 'Editar total enviado hoje';
-      inpQtd.onchange = function () { definirUsadoHoje(conta.id, inpQtd.value, limite); };
-      ctrls.appendChild(inpQtd);
-
-      var btnZ = document.createElement('button');
-      btnZ.type = 'button';
-      btnZ.className = 'btn btn-mini';
-      btnZ.textContent = 'Zerar';
-      btnZ.onclick = function () { definirUsadoHoje(conta.id, 0, limite); };
-      ctrls.appendChild(btnZ);
-
-      cotaBox.appendChild(cotaTopo);
-      cotaBox.appendChild(barWrap);
-      cotaBox.appendChild(ctrls);
-      card.appendChild(cotaBox);
-
       var urlBox = document.createElement('div');
       urlBox.className = 'url-preview';
-      urlBox.textContent = temLink
-        ? urlConvite
-        : '⚠️ Link /exec ainda não configurado para esta conta. Clique em "✏️ Link".';
+      urlBox.textContent = temLink ? urlConvite : 'Link ainda não inserido em index.html.';
       card.appendChild(urlBox);
-
-      if (editando) {
-        var editor = document.createElement('div');
-        editor.className = 'editor-box';
-
-        var criarCampo = function (rotulo, tipo, valor, placeholder) {
-          var wrap = document.createElement('div');
-          var lbl = document.createElement('label');
-          lbl.className = 'campo-label';
-          lbl.textContent = rotulo;
-          var inp = document.createElement('input');
-          inp.type = tipo;
-          inp.className = 'campo-input';
-          inp.value = valor || '';
-          if (placeholder) inp.placeholder = placeholder;
-          wrap.appendChild(lbl);
-          wrap.appendChild(inp);
-          editor.appendChild(wrap);
-          return inp;
-        };
-
-        var inpNome = criarCampo('Nome', 'text', conta.nome, 'Conta 01');
-        var inpEmail = criarCampo('E-mail', 'email', conta.email, 'cema.cerimonial01@gmail.com');
-        var inpUrl = criarCampo('Link de implantação (/exec)', 'url', conta.urlExec, 'https://script.google.com/macros/s/.../exec');
-        var inpLim = criarCampo('Limite diário', 'number', String(conta.limiteDiario), '100');
-        var inpObs = criarCampo('Observação / Setor', 'text', conta.observacao, 'Ex.: Setor Amarelo');
-
-        var acoesEd = document.createElement('div');
-        acoesEd.style.display = 'flex';
-        acoesEd.style.flexWrap = 'wrap';
-        acoesEd.style.justifyContent = 'space-between';
-        acoesEd.style.gap = '6px';
-
-        var btnRem = document.createElement('button');
-        btnRem.type = 'button';
-        btnRem.className = 'btn btn-mini btn-perigo';
-        btnRem.textContent = '🗑️ Remover';
-        btnRem.onclick = function () { removerConta(conta); };
-
-        var dirEd = document.createElement('div');
-        dirEd.style.display = 'flex';
-        dirEd.style.gap = '6px';
-
-        var btnCanc = document.createElement('button');
-        btnCanc.type = 'button';
-        btnCanc.className = 'btn btn-mini';
-        btnCanc.textContent = 'Cancelar';
-        btnCanc.onclick = function () {
-          delete contasEmEdicao[conta.id];
-          renderizarTudo();
-        };
-
-        var btnSalv = document.createElement('button');
-        btnSalv.type = 'button';
-        btnSalv.className = 'btn btn-primario';
-        btnSalv.style.padding = '5px 11px';
-        btnSalv.style.fontSize = '0.76rem';
-        btnSalv.textContent = '💾 Salvar';
-        btnSalv.onclick = function () {
-          salvarEdicaoConta(conta, {
-            nome: inpNome.value,
-            email: inpEmail.value,
-            urlExec: inpUrl.value,
-            limiteDiario: inpLim.value,
-            observacao: inpObs.value
-          });
-        };
-
-        dirEd.appendChild(btnCanc);
-        dirEd.appendChild(btnSalv);
-        acoesEd.appendChild(btnRem);
-        acoesEd.appendChild(dirEd);
-        editor.appendChild(acoesEd);
-        card.appendChild(editor);
-      }
 
       var acoes = document.createElement('div');
       acoes.className = 'card-acoes';
 
-      var btnAbrir = document.createElement('button');
-      btnAbrir.type = 'button';
-      btnAbrir.className = 'btn btn-primario btn-abrir-convite';
-      btnAbrir.textContent = '✉️ Abrir Convites';
-      btnAbrir.disabled = !temLink;
-      btnAbrir.onclick = function () { abrirLinkConviteConta(urlConvite, conta); };
+      var linkAbrir = document.createElement('a');
+      linkAbrir.className = 'btn btn-primario' + (temLink ? '' : ' desabilitado');
+      linkAbrir.textContent = '✉️ Abrir Convites';
+      if (temLink) {
+        linkAbrir.href = urlConvite;
+        linkAbrir.target = '_blank';
+        linkAbrir.rel = 'noopener noreferrer';
+      } else {
+        linkAbrir.setAttribute('aria-disabled', 'true');
+      }
 
       var btnCopiar = document.createElement('button');
       btnCopiar.type = 'button';
@@ -1125,73 +415,35 @@
         copiarTextoParaAreaTransferencia(urlConvite, 'Link de ' + conta.nome + ' copiado!');
       };
 
-      var btnEditar = document.createElement('button');
-      btnEditar.type = 'button';
-      btnEditar.className = 'btn btn-secundario';
-      btnEditar.textContent = editando ? '✕ Fechar' : '✏️ Link';
-      btnEditar.onclick = function () {
-        contasEmEdicao[conta.id] = !editando;
-        renderizarTudo();
-      };
-
-      acoes.appendChild(btnAbrir);
+      acoes.appendChild(linkAbrir);
       acoes.appendChild(btnCopiar);
-      acoes.appendChild(btnEditar);
       card.appendChild(acoes);
 
       return card;
     }
 
     function renderizarTudo() {
-      var contas = obterListaContasResolvida();
       var grid = document.getElementById('gridContas');
       if (!grid) return;
       grid.innerHTML = '';
 
-      var comLink = 0;
-      var usadoTotal = 0;
-      var limiteTotal = 0;
-
-      contas.forEach(function (conta) {
-        if (montarUrlConvites(conta.urlExec)) comLink++;
-        usadoTotal += obterUsadoHoje(conta.id);
-        limiteTotal += conta.limiteDiario;
+      var ativos = 0;
+      CONTAS_CONFIG.forEach(function (conta) {
+        if (montarUrlConvites(conta.urlExec)) ativos++;
         grid.appendChild(renderizarCardConta(conta));
       });
 
-      var restanteTotal = Math.max(0, limiteTotal - usadoTotal);
-      var pctGlobal = limiteTotal > 0 ? Math.min(100, Math.round((usadoTotal / limiteTotal) * 100)) : 0;
-
-      document.getElementById('resumoDataHoje').textContent = '📅 Hoje (' + formatarDataBr(estadoApp.data) + ')';
-      document.getElementById('resumoContasConfiguradas').textContent = '🔗 ' + comLink + ' de ' + contas.length + ' contas com link';
-      document.getElementById('resumoCotaGlobal').textContent = '📊 Enviados hoje: ' + usadoTotal + ' / ' + limiteTotal;
-      document.getElementById('resumoRestanteGlobal').textContent = '✉️ Disponível est.: ' + restanteTotal;
-
-      var barGlobal = document.getElementById('barraGlobalFill');
-      if (barGlobal) {
-        barGlobal.style.width = pctGlobal + '%';
-        barGlobal.style.backgroundColor = usadoTotal >= limiteTotal && limiteTotal > 0 ? '#dc2626' : '#2563eb';
+      var resumo = document.getElementById('resumoContasConfiguradas');
+      if (resumo) {
+        resumo.textContent = ativos + ' de ' + CONTAS_CONFIG.length + ' links ativos';
       }
-
-      atualizarBlocoExportacao(false);
     }
 
-    carregarEstadoInicial();
     renderizarTudo();
 
     window.__PORTAL_CONVITES_API = {
       CONTAS_CONFIG: CONTAS_CONFIG,
       montarUrlConvites: montarUrlConvites,
-      obterListaContasResolvida: obterListaContasResolvida,
-      obterUsadoHoje: obterUsadoHoje,
-      definirUsadoHoje: definirUsadoHoje,
-      ajustarUsadoHoje: ajustarUsadoHoje,
-      zerarTodosContadores: zerarTodosContadores,
-      salvarEdicaoConta: salvarEdicaoConta,
-      salvarNovaConta: salvarNovaConta,
-      removerConta: removerConta,
-      atualizarBlocoExportacao: atualizarBlocoExportacao,
-      carregarEstadoInicial: carregarEstadoInicial,
       renderizarTudo: renderizarTudo
     };
   </script>
